@@ -1,0 +1,4 @@
+interface:
+  display_name: "详情页顾虑顺序 Brief"
+  short_description: "把评价顾虑、竞品详情页和产品资料转成12屏详情页Brief与作图Prompt。"
+  default_prompt: "用这个技能把评价洞察、竞品详情页和产品资料整理成12屏详情页Brief，并生成每屏AI作图Prompt。"
